@@ -1,0 +1,28 @@
+.primary-btn {
+  /* Give the transition a starting point if you haven't already */
+  background-color: #2563eb; 
+  
+  /* 1. PERFORMANCE: Never use 'all'. Specify exactly what is changing. */
+  transition: background-color 0.2s ease-in-out, 
+              transform 0.2s ease-in-out, 
+              box-shadow 0.2s ease-in-out;
+}
+
+.primary-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  /* 2. VISUAL DEPTH: Adding a shadow makes the "lift" effect look real */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
+}
+
+/* 3. TACTILE FEEDBACK: Makes the button feel "pushed" when clicked */
+.primary-btn:active {
+  transform: translateY(0); /* Pushes it back down */
+  box-shadow: none;
+}
+
+/* 4. ACCESSIBILITY: Crucial for users navigating with a keyboard */
+.primary-btn:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
